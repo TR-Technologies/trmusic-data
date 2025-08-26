@@ -1,12 +1,10 @@
 [
   {
-    "title": "Cholo Bangladesh",
-    "artist": "TR Beats",
-    "url": "https://your-storage.com/song1.mp3"
-  },
-  {
-    "title": "TR Anthem",
-    "artist": "TR MUSIC",
-    "url": "https://your-storage.com/song2.mp3"
+    "title": "Amar Shonar Bangla",
+    "artist": "Rabindranath Tagore",
+    "url": "https://ia800905.us.archive.org/33/items/AmarSonarBanglaRabindraSangeet/Amar%20Sonar%20Bangla%20-%20Rabindra%20Sangeet.mp3",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_Bangladesh.svg/640px-Flag_of_Bangladesh.svg.png",
+    "duration": "3:45",
+    "genre": "Patriotic"
   }
 ]
